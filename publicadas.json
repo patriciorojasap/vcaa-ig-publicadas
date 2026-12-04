@@ -1,7 +1,16 @@
 {
   "cuenta": "vcaa_inmobiliaria_e_inversion",
-  "actualizado": "2026-12-03T15:32:21.131Z",
+  "actualizado": "2026-12-04T15:31:39.424Z",
   "posts": [
+    {
+      "id": "2026-12-04-administracion-arriendo",
+      "permalink": "https://www.instagram.com/p/DgiCCe7oIxd/",
+      "fecha": "2026-12-04T15:31:28.696Z",
+      "tema": "Cada mes persigues el arriendo. ¿Y si lo cobra otro?",
+      "alt": "Portada: Cada mes persigues el arriendo. ¿Y si lo cobra otro?",
+      "portada": "2026/12/2026-12-04-administracion-arriendo/01.jpg",
+      "laminas": 7
+    },
     {
       "id": "2026-12-03-vendes-en-chillan-que-mira-quien-compra",
       "permalink": "https://www.instagram.com/p/DgfdUQrGy1L/",
@@ -99,15 +108,6 @@
       "tema": "¿Sabías que ya hay créditos hipotecarios a 40 años?",
       "alt": "Portada sobre créditos hipotecarios a 40 años. Foto de fondo: una mano entrega unas llaves a otra, entre cajas de mudanza, con un velo azul. «Si buscas tu primera propiedad. ¿Sabías que ya hay créditos hipotecarios a 40 años?»",
       "portada": "2026/11/2026-11-20-hipoteca-joven-90/01.jpg",
-      "laminas": 9
-    },
-    {
-      "id": "2026-11-19-arrendatario-atraso-dia-1",
-      "permalink": "https://www.instagram.com/p/Df7pm0hlOGp/",
-      "fecha": "2026-11-19T17:46:54.981Z",
-      "tema": "Tu arrendatario se atrasó. Hoy es el día 1.",
-      "alt": "Portada sobre qué hacer si tu arrendatario se atrasa: en grande, «DÍA 1». «Tu arrendatario se atrasó. Hoy es el día 1.» Actúa hoy, con orden y por escrito. Esperar no ayuda. Foto: un manojo de llaves sobre una mesa de madera oscura.",
-      "portada": "2026/11/2026-11-19-arrendatario-atraso-dia-1/01.jpg",
       "laminas": 9
     }
   ]
