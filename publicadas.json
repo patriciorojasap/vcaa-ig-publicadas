@@ -1,7 +1,16 @@
 {
   "cuenta": "vcaa_inmobiliaria_e_inversion",
-  "actualizado": "2026-12-18T15:31:54.056Z",
+  "actualizado": "2026-12-19T15:31:57.065Z",
   "posts": [
+    {
+      "id": "2026-12-19-vendes-tu-casa-y-sigues-viviendo-en-ella",
+      "permalink": "https://www.instagram.com/p/DhIp9eIm0_v/",
+      "fecha": "2026-12-19T15:31:31.340Z",
+      "tema": "Vendes tu casa y sigues viviendo ahí. ¿Cómo la muestras?",
+      "alt": "Portada: Vendes tu casa y sigues viviendo ahí. ¿Cómo la muestras?",
+      "portada": "2026/12/2026-12-19-vendes-tu-casa-y-sigues-viviendo-en-ella/01.jpg",
+      "laminas": 7
+    },
     {
       "id": "2026-12-18-te-entregan-tu-depto-de-inversion-quien-lo-recibe",
       "permalink": "https://www.instagram.com/p/DhGFMNTEeOw/",
@@ -100,15 +109,6 @@
       "alt": "Portada: Si llegan muchos. Diez personas quieren tu depto. ¿A quién le arriendas?",
       "portada": "2026/12/2026-12-09-diez-personas-quieren-tu-depto/01.jpg",
       "laminas": 7
-    },
-    {
-      "id": "2026-12-08-te-sobra-una-propiedad-arriendas-o-vendes",
-      "permalink": "https://www.instagram.com/p/DgrJqFtli7Q/",
-      "fecha": "2026-12-08T04:31:13.208Z",
-      "tema": "¿Tienes una propiedad y no sabes si arrendar o vender?",
-      "alt": "Portada: ¿Tienes una propiedad y no sabes si arrendar o vender?",
-      "portada": "2026/12/2026-12-08-te-sobra-una-propiedad-arriendas-o-vendes/01.jpg",
-      "laminas": 6
     }
   ]
 }
