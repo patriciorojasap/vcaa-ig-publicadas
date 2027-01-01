@@ -1,7 +1,16 @@
 {
   "cuenta": "vcaa_inmobiliaria_e_inversion",
-  "actualizado": "2026-12-31T15:32:00.519Z",
+  "actualizado": "2027-01-01T15:31:48.973Z",
   "posts": [
+    {
+      "id": "2027-01-01-felices-fiestas",
+      "permalink": "https://www.instagram.com/p/DhqIRUMGxzT/",
+      "fecha": "2027-01-01T15:31:17.621Z",
+      "tema": "Se termina un año y uno vuelve a lo de siempre:",
+      "alt": "Imagen generada con IA: se termina un año con una tarde en el patio de una casa. Texto: «Felices fiestas. Esperamos que tengan un excelente año 2027 y que puedan cumplir todos sus objetivos. Saludos, VCAA Gestión Inmobiliaria. WhatsApp +56 9 4717 9106.»",
+      "portada": "2027/01/2027-01-01-felices-fiestas/01.jpg",
+      "laminas": 1
+    },
     {
       "id": "2026-12-31-feliz-2027",
       "permalink": "https://www.instagram.com/p/Dhnjg16liRl/",
@@ -99,15 +108,6 @@
       "tema": "Tu arrendatario se va en enero. ¿Qué haces esta semana?",
       "alt": "Portada: Tu arrendatario se va en enero. ¿Qué haces esta semana? Tema: se va en enero.",
       "portada": "2026/12/2026-12-21-tu-arrendatario-se-va-en-enero-que-haces/01.jpg",
-      "laminas": 7
-    },
-    {
-      "id": "2026-12-20-te-devuelven-el-depto-con-danos-alcanza-la-garantia",
-      "permalink": "https://www.instagram.com/p/DhLOxvHkaEC/",
-      "fecha": "2026-12-20T15:31:41.497Z",
-      "tema": "Te devuelven el depto con daños. ¿Alcanza la garantía?",
-      "alt": "Portada: Te devuelven el depto con daños. ¿Alcanza la garantía? Tema: alcanza la garantía.",
-      "portada": "2026/12/2026-12-20-te-devuelven-el-depto-con-danos-alcanza-la-garantia/01.jpg",
       "laminas": 7
     }
   ]
